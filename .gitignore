@@ -1,0 +1,33 @@
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables (API keys etc.)
+.env
+
+# VS Code / PyCharm configs
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local databases (Chroma, FAISS, etc.)
+chroma_db/
+*.db
+
+# OS cruft
+.DS_Store
+Thumbs.db
